@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">MoviesX</string>
+    <string name="Details">MovieX</string>
+    <string name="name_app">MovieX</string>
+    <string name="treding">Treding</string>
+    <string name="view">view</string>
+    <string name="loading_failed">Failed to load</string>
+    <string name="Back">Back</string>
+    <string name="watch">Watch</string>
+    <string name="retry">Retry</string>
+    <string name="loading">Loading</string>
+    <string name="trailer">Trailer</string>
+</resources>
